@@ -1,0 +1,38 @@
+parsed 26 management frames, 1 station(s)
+
+STA aa:00:00:00:00:01
+  17:20:01.010  assoc-req    02:00:00:00:01:00
+  17:20:01.020  assoc        02:00:00:00:01:00  [assoc]
+  17:20:01.500  btm-req      02:00:00:00:01:00  [candidates=2]
+  17:20:01.512  btm-resp     02:00:00:00:01:00
+  17:20:01.560  deauth       02:00:00:00:01:00  [class2-frame-from-nonassoc]
+  17:20:01.700  assoc-req    02:00:00:00:02:00
+  17:20:01.740  assoc        02:00:00:00:02:00  [reassoc]
+  17:20:02.600  rrm-req      02:00:00:00:02:00
+  17:20:02.740  rrm-report   02:00:00:00:02:00
+  17:20:03.100  disassoc     02:00:00:00:02:00  [sta-left-bss]
+  17:20:03.500  assoc-req    02:00:00:00:03:00
+  17:20:03.520  assoc        02:00:00:00:03:00  [reassoc]
+  17:20:04.500  deauth       02:00:00:00:03:00  [sta-left-bss]
+  17:20:04.555  assoc-req    02:00:00:00:01:00
+  17:20:04.560  assoc        02:00:00:00:01:00  [reassoc]
+  17:20:05.100  assoc-req    02:00:00:00:02:00
+  17:20:05.120  assoc-fail   02:00:00:00:02:00  [ap-overload]
+  roams:
+    02:00:00:00:01:00 → 02:00:00:00:02:00  gap 180.0 ms  trigger=btm  candidates=2
+    02:00:00:00:02:00 → 02:00:00:00:03:00  gap 420.0 ms  trigger=11k+disassoc  candidates=None   ← long outage
+    02:00:00:00:03:00 → 02:00:00:00:01:00  gap 60.0 ms  trigger=autonomous  candidates=None
+
+SUMMARY
+  stations: 1
+  roams: 3
+  roams_by_trigger: {'btm': 1, '11k+disassoc': 1, 'autonomous': 1}
+  gaps_measured: 3
+  gaps_unknown: 0
+  gap_ms_min: 60.0
+  gap_ms_median: 180.0
+  gap_ms_max: 420.0
+  assoc_success: 4
+  assoc_fail: 1
+  btm_requested: 1
+  btm_responded: 1

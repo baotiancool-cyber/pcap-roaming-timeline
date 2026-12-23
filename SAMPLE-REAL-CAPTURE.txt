@@ -1,0 +1,36 @@
+parsed 448 management frames, 6 station(s)
+
+STA 00:0d:93:82:36:3a
+  14:14:51.505  assoc-req    00:0c:41:82:b2:55
+  14:14:51.507  assoc        00:0c:41:82:b2:55  [assoc]
+  14:15:22.659  disassoc     00:0c:41:82:b2:55  [reason-8]
+  (no roaming between BSSIDs observed)
+
+STA 00:0f:66:16:94:73
+  (no roaming between BSSIDs observed)
+
+STA 11:5a:08:13:2c:86
+  (no roaming between BSSIDs observed)
+
+STA 40:04:94:70:85:fd
+  (no roaming between BSSIDs observed)
+
+STA 4a:91:5a:a3:e4:0b
+  (no roaming between BSSIDs observed)
+
+STA 54:63:6b:d4:80:65
+  (no roaming between BSSIDs observed)
+
+SUMMARY
+  stations: 6
+  roams: 0
+  roams_by_trigger: {}
+  gaps_measured: 0
+  gaps_unknown: 0
+  gap_ms_min: None
+  gap_ms_median: None
+  gap_ms_max: None
+  assoc_success: 1
+  assoc_fail: 0
+  btm_requested: 0
+  btm_responded: 0
