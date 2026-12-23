@@ -117,6 +117,21 @@ half the time does not get run at all.
 The one place third-party code appears is `tools/make_sample.py`, which fabricates
 the test capture and needs scapy. It is a test fixture, not part of the tool.
 
+## Figures
+
+`tools/make_figures.py` renders two figures from a capture — for a report or a
+portfolio entry, not part of the tool (it needs matplotlib):
+
+```
+figures/roam-timeline.png    association intervals per AP, outage windows,
+                             and which mechanism triggered each move
+figures/terminal-output.png  the tool's real output, rendered as a terminal
+```
+
+The timeline picture is the fastest way to show a client what the tool does.
+Two things it makes obvious that a log dump does not: which roam was slow
+(420 ms against 60 ms), and whether steering was even involved.
+
 ## Tests
 
 ```
